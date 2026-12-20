@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "noctoboard")(type "KiCad")(uri "${KIPRJMOD}/lib/noctoboard.kicad_sym")(options "")(descr "NoctoBoard parts (LCSC via easyeda2kicad + custom Black Pill/StepStick)"))
+)

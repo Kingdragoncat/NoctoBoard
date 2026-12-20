@@ -1,0 +1,27 @@
+# Private notes, handoffs, scripts, backups, and scratch exports
+AI-HANDOFF/
+AGENTS.md
+NoctoBoard_Gemini_Import.md
+NoctoBoard-design-review.md
+journal/
+build-screenshots/
+pcb_preview.png
+
+Noctoboard/tools/
+Noctoboard/Noctoboard-backups/
+Noctoboard/work_8drivers/
+Noctoboard/lib/noctoboard.3dshapes-original-step/
+
+# KiCad local/temp files
+Noctoboard/*.lck
+Noctoboard/~*.lck
+Noctoboard/*.kicad_prl
+Noctoboard/DRC.rpt
+*.bak
+fp-info-cache
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

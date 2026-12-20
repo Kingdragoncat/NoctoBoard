@@ -1,0 +1,6 @@
+Qty,Where,Part,LCSC Part #,Notes
+2,"F1,F2",ATO blade fuse 10A,C142683,push into fuse holders
+1,F3,ATO blade fuse 15A (bed),C142684,push into fuse holder
+22,JP1-JP22 + spares,2.54 mm jumper cap,C5305,one per 3-pin voltage selector; spares for DIAG / CAN / USB jumpers
+8,"U7-U10,U13-U16",TMC2209 StepStick driver module,(buy separately),plug in with EN pin facing the square pad / silkscreen mark
+1 set,all JST,JST XH 2/3/4/5-pin housings and crimps,(buy separately),for cable harnesses

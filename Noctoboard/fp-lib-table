@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "noctoboard")(type "KiCad")(uri "${KIPRJMOD}/lib/noctoboard.pretty")(options "")(descr "NoctoBoard footprints with 3D models in ./lib/noctoboard.3dshapes"))
+)
