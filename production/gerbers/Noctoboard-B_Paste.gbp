@@ -1,12 +1,12 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
-%TF.CreationDate,2026-12-19T21:52:58-05:00*%
-%TF.ProjectId,Noctoboard,4e6f6374-6f62-46f6-9172-642e6b696361,0.5*%
-%TF.SameCoordinates,Original*%
-%TF.FileFunction,Paste,Bot*%
-%TF.FilePolarity,Positive*%
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*
+G04 #@! TF.CreationDate,2026-12-22T00:29:43-05:00*
+G04 #@! TF.ProjectId,Noctoboard,4e6f6374-6f62-46f6-9172-642e6b696361,0.5*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Paste,Bot*
+G04 #@! TF.FilePolarity,Positive*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-19 21:52:58*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-22 00:29:43*
 %MOMM*%
 %LPD*%
 G01*

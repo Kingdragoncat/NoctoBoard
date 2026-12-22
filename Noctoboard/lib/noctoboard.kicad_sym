@@ -1288,7 +1288,7 @@
 			)
 		)
 	)
-  (symbol "B340A"
+  (symbol "B340A" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
@@ -1440,7 +1440,7 @@
 			)
 		)
 	)
-  (symbol "BAT54"
+  (symbol "BAT54" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
@@ -2689,7 +2689,7 @@
 			)
 		)
 	)
-  (symbol "BZT52C15"
+  (symbol "BZT52C15" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "ZD"
@@ -2849,7 +2849,7 @@
 			)
 		)
 	)
-  (symbol "C_100nF_0805"
+  (symbol "C_100nF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -3031,7 +3031,7 @@
 			)
 		)
 	)
-  (symbol "C_100uF_35V"
+  (symbol "C_100uF_35V" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -3236,7 +3236,7 @@
 			)
 		)
 	)
-  (symbol "C_10nF_0805"
+  (symbol "C_10nF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -3418,7 +3418,7 @@
 			)
 		)
 	)
-  (symbol "C_10uF_50V_0805"
+  (symbol "C_10uF_50V_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -3590,7 +3590,7 @@
 			)
 		)
 	)
-  (symbol "C_220uF_16V_Polymer"
+  (symbol "C_220uF_16V_Polymer" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -3785,7 +3785,7 @@
 			)
 		)
 	)
-  (symbol "C_22uF_35V"
+  (symbol "C_22uF_35V" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -4000,7 +4000,7 @@
 			)
 		)
 	)
-  (symbol "C_470uF_35V"
+  (symbol "C_470uF_35V" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -5767,7 +5767,7 @@
 			)
 		)
 	)
-  (symbol "LED_GREEN_0805"
+  (symbol "LED_GREEN_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "LED"
@@ -5981,7 +5981,7 @@
 			)
 		)
 	)
-  (symbol "L_15uH_8x8"
+  (symbol "L_15uH_8x8" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "L"
@@ -6366,7 +6366,7 @@
 			)
 		)
 	)
-  (symbol "R_100R_0805"
+  (symbol "R_100R_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -6507,7 +6507,7 @@
 			)
 		)
 	)
-  (symbol "FB_600R_0805"
+  (symbol "FB_600R_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "FB"
@@ -6648,7 +6648,7 @@
 			)
 		)
 	)
-  (symbol "R_10k_0805"
+  (symbol "R_10k_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -6789,7 +6789,7 @@
 			)
 		)
 	)
-  (symbol "R_1k_0805"
+  (symbol "R_1k_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -6930,7 +6930,7 @@
 			)
 		)
 	)
-  (symbol "R_2.2k_0805"
+  (symbol "R_2.2k_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -7071,7 +7071,7 @@
 			)
 		)
 	)
-  (symbol "R_220R_0805"
+  (symbol "R_220R_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -7212,7 +7212,7 @@
 			)
 		)
 	)
-  (symbol "R_3.24k_0805"
+  (symbol "R_3.24k_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -7353,7 +7353,7 @@
 			)
 		)
 	)
-  (symbol "R_330R_0805"
+  (symbol "R_330R_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -7494,7 +7494,7 @@
 			)
 		)
 	)
-  (symbol "R_4.7k_0805"
+  (symbol "R_4.7k_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -7635,7 +7635,7 @@
 			)
 		)
 	)
-  (symbol "SMBJ24A"
+  (symbol "SMBJ24A" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
@@ -7813,7 +7813,7 @@
 			)
 		)
 	)
-  (symbol "SS14"
+  (symbol "SS14" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
@@ -11808,7 +11808,7 @@
 			)
 		)
 	)
-  (symbol "C_30pF_0805"
+  (symbol "C_30pF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -11980,7 +11980,7 @@
 			)
 		)
 	)
-  (symbol "C_2.2uF_0805"
+  (symbol "C_2.2uF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -12162,7 +12162,7 @@
 			)
 		)
 	)
-  (symbol "C_4.7uF_0805"
+  (symbol "C_4.7uF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -12344,7 +12344,7 @@
 			)
 		)
 	)
-  (symbol "C_1uF_0805"
+  (symbol "C_1uF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
@@ -12526,7 +12526,7 @@
 			)
 		)
 	)
-  (symbol "R_5.1k_0805"
+  (symbol "R_5.1k_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -12667,7 +12667,7 @@
 			)
 		)
 	)
-  (symbol "R_22R_0805"
+  (symbol "R_22R_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -12808,7 +12808,7 @@
 			)
 		)
 	)
-  (symbol "R_120R_0805"
+  (symbol "R_120R_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "R"
@@ -14645,7 +14645,7 @@
 			)
 		)
 	)
-  (symbol "C_22uF_0805"
+  (symbol "C_22uF_0805" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes))
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "C"
