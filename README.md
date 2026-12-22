@@ -151,6 +151,12 @@ All JLCPCB fabrication files are in [`production/`](production/):
 - [`production/ORDERING.md`](production/ORDERING.md) — JLCPCB order settings, preview checks, and current LCSC stock notes
 - [`BOM.csv`](BOM.csv) — full parts list with unit pricing and stock snapshot
 
+## tooling & ai disclosure
+
+![AI-Assisted](https://img.shields.io/badge/AI-Assisted-blue)
+
+**Tooling & AI Disclosure:** NoctoBoard's architecture, part selection, schematic design, board layout, and hand-routed power/fan stages were designed by Jonah N & Chase D. AI tools (Gemini / Antigravity) were used as an engineering assistant along the way for datasheet sanity checks, DRC/ERC review, debugging helper Python scripts (like silkscreen formatting and BoardSnap), and experimenting with scripted layout cleanup.
+
 ## license
 
 Do whatever you want with it — open hardware, no warranty.
