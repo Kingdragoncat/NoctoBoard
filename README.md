@@ -1,4 +1,10 @@
-# NoctoBoard
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-lockup-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="images/logo-lockup.png">
+    <img alt="NoctoBoard" src="images/logo-lockup.png" width="620">
+  </picture>
+</p>
 
 We broke a BTT Octopus V1.1, so we designed our own replacement for our 1 m tall handmade delta printer. NoctoBoard Rev 0.5 is a 4-layer Klipper mainboard built around an STM32F446VET6 with 8 pluggable TMC2209 StepStick sockets, fused split 24V power inputs, reverse-polarity protection, CAN, USB-C, and an onboard ESP32-C3.
 
