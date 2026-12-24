@@ -14,6 +14,8 @@ We broke a BTT Octopus V1.1, so we designed our own replacement for our 1 m tall
 
 ![NoctoBoard Rev 0.5 top 3D render](images/3d_top.png)
 
+![NoctoBoard Rev 0.5 bottom 3D render](images/3d_bottom.png)
+
 ![NoctoBoard Rev 0.5 alternate 3D angle](images/3d_iso_alt.png)
 
 ## specs
@@ -28,7 +30,7 @@ We broke a BTT Octopus V1.1, so we designed our own replacement for our 1 m tall
 - **Sensors & probes:** 4 endstops + 2 filament runout ports (RC filtered), 3-pin inductive probe (24V/5V jumper), 5-pin BLTouch port
 - **LEDs:** 74HCT125 5V level shifter driving APA102 (4P) and NeoPixel (3P) headers, internal or external 5V
 - **Comms & extras:** USB-C (90 Ω differential pair, SRV05-4 ESD, DFU flashing), TJA1051T/3 CAN bus with 120 Ω jumper, ESP32-C3-MINI-1 (WiFi/BLE) with 4-layer antenna keepout, I2C header, Neptune 3 Pro screen port (`J42`), NC e-stop loop that cuts driver enable in hardware
-- **Board:** 189.05 × 207.05 mm, 4 layers, 1.6 mm (JLC04161H-7628 stackup), 289 parts, 255 nets, 0 back-side parts
+- **Board:** 189.05 × 207.05 mm, 4 layers, 1.6 mm (JLC04161H-7628 stackup, black soldermask, white silkscreen), 289 parts, 255 nets, 0 back-side parts
 
 ## pcb layout
 

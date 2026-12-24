@@ -23,6 +23,7 @@ If you modify the PCB, re-export Gerbers/drill files and regenerate `jlc-bom.csv
 | Layers | **4** |
 | Thickness | **1.6 mm** |
 | Stackup | **JLC04161H-7628** (used for the 90 ohm USB D+/D- pair: 0.26 mm width / 0.15 mm gap) |
+| PCB Color | **Black** (white silkscreen) |
 | Surface finish | **HASL lead-free** (or ENIG if you prefer flat pads for the LQFP-100) |
 | Outer copper | **1 oz** |
 | PCB Assembly | **Economic**, top side only |
